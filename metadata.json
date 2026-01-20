@@ -1,0 +1,7 @@
+{
+  "name": "AI Design Studio Pro",
+  "description": "A high-end AI-powered graphic design platform for creating flyers, business cards, and social media content for over 50 business niches.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
